@@ -1,0 +1,23 @@
+{
+  "project": "EMO v2 - Emotion-Aware Interactive Robot",
+  "board": "Arduino Uno or Nano",
+  "inputs": [
+    "HC-SR04 ultrasonic sensor",
+    "3 push buttons",
+    "laptop microphone"
+  ],
+  "processing": [
+    "Arduino rule-based state logic",
+    "Python speech-to-text phrase mapping"
+  ],
+  "outputs": [
+    "16x2 I2C LCD",
+    "head servo",
+    "left arm servo",
+    "right arm servo",
+    "optional passive buzzer"
+  ],
+  "serial": "USB serial at 9600 baud",
+  "voice_recognition": "Google online speech recognition via SpeechRecognition; typed fallback available",
+  "note": "Simulated emotional expression; not genuine emotion or validated emotion recognition."
+}

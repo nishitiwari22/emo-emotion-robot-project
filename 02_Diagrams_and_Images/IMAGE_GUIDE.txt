@@ -1,0 +1,5 @@
+EMO_CONCEPT.png – original starter concept illustration.
+WIRING_OVERVIEW.png – original basic wiring reference from v1.
+DECISION_FLOW.png – original input/decision/output explainer.
+WIRING_OVERVIEW_V2.png – updated wiring with head and two arm servos and external power.
+VOICE_INTERACTION_FLOW.png – microphone-to-Python-to-Arduino pathway.
